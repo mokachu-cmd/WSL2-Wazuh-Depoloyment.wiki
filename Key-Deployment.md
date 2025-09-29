@@ -1,4 +1,4 @@
-**### Key Deployment Focus: Reliable Networking**
+### **Key Deployment Focus: Reliable Networking**
 
 The primary challenge in this setup—the dynamic IP address assigned to the WSL2 instance—is solved by:
 
